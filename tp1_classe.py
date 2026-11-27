@@ -8,6 +8,12 @@ class Ordinateur:
         texte = self.nom + " , " + str(self.ram) + " GB "
         return (texte)
 
+    def declarer_panne(self):
+        self.en_panne = True
+
+    def reparer(self):
+        self.en_panne = False
+
 pc1 = Ordinateur("PC01", 8)
 pc2 = Ordinateur("PC02", 16)
 pc3 = Ordinateur("PC03", 4)
@@ -19,3 +25,7 @@ print(pc3)
 pc3.ram = 8
 print("La nouvelle ram du PC03 est :", pc3.ram)  
 
+pc2.declarer_panne()
+print("Le PC01 est en panne :", pc1.en_panne)
+print("Le PC02 est en panne :", pc2.en_panne)
+print("Le PC03 est en panne :", pc3.en_panne)
