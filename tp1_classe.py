@@ -1,6 +1,6 @@
 class Ordinateur:
     def __init__(self, nom, ram):
-        self.nom = nom
+        self.nom = nom 
         self.ram = ram
         self.en_panne = False
 
@@ -14,6 +14,9 @@ class Ordinateur:
     def reparer(self):
         self.en_panne = False
 
+    def est_puissant(self):
+        return self.ram >= 16
+    
 pc1 = Ordinateur("PC01", 8)
 pc2 = Ordinateur("PC02", 16)
 pc3 = Ordinateur("PC03", 4)
@@ -29,3 +32,7 @@ pc2.declarer_panne()
 print("Le PC01 est en panne :", pc1.en_panne)
 print("Le PC02 est en panne :", pc2.en_panne)
 print("Le PC03 est en panne :", pc3.en_panne)
+
+print("La ram du PC1 est supérieur ou égal à 16 :", pc1.est_puissant())
+print("La ram du PC2 est supérieur ou égal à 16 :", pc2.est_puissant())
+print("La ram du PC3 est supérieur ou égal à 16 :", pc3.est_puissant())
