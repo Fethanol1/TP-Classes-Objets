@@ -17,6 +17,13 @@ class Ordinateur:
     def est_puissant(self):
         return self.ram >= 16
     
+    def ajouter_ram(self, go):
+        if go > 0:
+            self.ram += go
+            return(True)
+        else :
+            return(False)
+    
 pc1 = Ordinateur("PC01", 8)
 pc2 = Ordinateur("PC02", 16)
 pc3 = Ordinateur("PC03", 4)
@@ -36,3 +43,12 @@ print("Le PC03 est en panne :", pc3.en_panne)
 print("La ram du PC1 est supérieur ou égal à 16 :", pc1.est_puissant())
 print("La ram du PC2 est supérieur ou égal à 16 :", pc2.est_puissant())
 print("La ram du PC3 est supérieur ou égal à 16 :", pc3.est_puissant())
+
+pc1.ajouter_ram(8)
+print(pc1.ram)
+
+pc1.ajouter_ram(0)
+print(pc1.ram)
+
+pc1.ajouter_ram(-4)
+print(pc1.ram)
