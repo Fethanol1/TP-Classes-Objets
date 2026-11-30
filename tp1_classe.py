@@ -67,3 +67,14 @@ def nb_en_panne(parc):
     return(compteur_panne)
 
 print("Le nombre(s) de PC en panne :", nb_en_panne(PARC))
+
+def plus_puissant(parc):
+    ram_max = 0
+    nom_pc_plus_puissant = ""
+    for pc in parc:
+        if pc.ram > ram_max:
+            ram_max = pc.ram
+            nom_pc_plus_puissant = pc.nom  
+    return(nom_pc_plus_puissant)
+
+print("Le PC le plus puissant est :", plus_puissant(PARC))
