@@ -5,7 +5,9 @@ class Ordinateur:
         self.en_panne = False
 
     def __str__(self):
-        texte = self.nom + " , " + str(self.ram) + " GB "
+        texte = self.nom + " (" + str(self.ram) + " Go)"
+        if self.en_panne == True:
+            texte = texte + " - EN PANNE"
         return (texte)
 
     def declarer_panne(self):
@@ -52,3 +54,7 @@ print(pc1.ram)
 
 pc1.ajouter_ram(-4)
 print(pc1.ram)
+
+PARC = [pc1, pc2, pc3]
+for pc in PARC :
+    print(pc)
