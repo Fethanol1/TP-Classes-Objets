@@ -58,3 +58,12 @@ print(pc1.ram)
 PARC = [pc1, pc2, pc3]
 for pc in PARC :
     print(pc)
+
+def nb_en_panne(parc):
+    compteur_panne = 0
+    for pc in parc:
+        if pc.en_panne == True:
+            compteur_panne += 1
+    return(compteur_panne)
+
+print("Le nombre(s) de PC en panne :", nb_en_panne(PARC))
