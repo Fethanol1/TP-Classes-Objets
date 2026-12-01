@@ -78,3 +78,26 @@ def plus_puissant(parc):
     return(nom_pc_plus_puissant)
 
 print("Le PC le plus puissant est :", plus_puissant(PARC))
+
+donnees = [
+    {"nom": "PC01", "ram": 8, "en_panne": False},
+    {"nom": "PC02", "ram": 16, "en_panne": True},
+    {"nom": "PC03", "ram": 4, "en_panne": False},
+    {"nom": "PC04", "ram": 32, "en_panne": False},
+    {"nom": "PC05", "ram": 8, "en_panne": True},
+]
+
+def creer_parc(donnees):
+    PARC_2 = []
+    for pc in donnees:
+        toto = Ordinateur(pc["nom"], pc["ram"])
+        if pc["en_panne"] == True:
+            toto.declarer_panne()
+        PARC_2.append(toto)
+        print(toto)
+    print("Le nombre(s) de PC en panne :", nb_en_panne(PARC_2))
+    print("Le PC le plus puissant est :", plus_puissant(PARC_2))
+    return(PARC_2)
+        
+creer_parc(donnees)
+
