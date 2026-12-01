@@ -101,3 +101,12 @@ def creer_parc(donnees):
         
 creer_parc(donnees)
 
+print("PROGRAMME DE TEST")
+
+pc_TEST = Ordinateur("PC-TEST", 8)
+pc_TEST.ajouter_ram(8)
+pc_TEST.declarer_panne()
+pc_TEST.reparer()
+print(pc_TEST) 
+# Le print doit retourner "PC-TEST" (16Go)
+
