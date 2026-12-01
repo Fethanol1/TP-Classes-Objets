@@ -90,11 +90,11 @@ donnees = [
 def creer_parc(donnees):
     PARC_2 = []
     for pc in donnees:
-        toto = Ordinateur(pc["nom"], pc["ram"])
+        pc_en_cours = Ordinateur(pc["nom"], pc["ram"])
         if pc["en_panne"] == True:
-            toto.declarer_panne()
-        PARC_2.append(toto)
-        print(toto)
+            pc_en_cours.declarer_panne()
+        PARC_2.append(pc_en_cours)
+        print(pc_en_cours)
     print("Le nombre(s) de PC en panne :", nb_en_panne(PARC_2))
     print("Le PC le plus puissant est :", plus_puissant(PARC_2))
     return(PARC_2)
